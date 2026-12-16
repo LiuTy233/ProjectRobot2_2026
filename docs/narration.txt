@@ -1,0 +1,15 @@
+Hello. This is Project Robot Two. It is built with a micro:bit V2, a K210 vision module, and a speaker. It can recognize faces, show a number on the LED screen, and play a melody for each person. Let me show you the hardware, the face registration, and a short demo.
+
+Here is the robot. The micro:bit V2 is the main controller. The K210 module is the camera. It looks at the face and sends back a number. The two boards talk over a serial connection. The speaker is built into the micro:bit. Power comes from the battery pack.
+
+First, we register faces. We show each person's face to the K210 module. Each face gets an ID: zero, one, two. The module stores the face and uses that ID when it sees the person again.
+
+This is the program in MakeCode. On start, it sets up the serial connection and turns on the speaker. In the first loop, it asks the module for a face ID. If the ID is zero or greater, it shows the number on the LED screen. In the second loop, it plays a different melody for each ID.
+
+Now the demo. I show my face. The module recognizes me and the LED shows zero. A second registered face shows one, and the next person shows two. Each person has a different melody. The program shows a number only when it recognizes a face.
+
+About privacy. Face templates stay inside the K210 module. The micro:bit only receives a number, not an image. The robot does not connect to the internet. For the demo, we only register people who agree.
+
+A Python program hashes each face ID with a random salt. Only the salt and the digest are stored. If one character changes, the check fails.
+
+That is our robot. It can recognize faces, show numbers, and play music. Thank you for watching.
