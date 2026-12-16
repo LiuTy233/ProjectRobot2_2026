@@ -12,7 +12,7 @@ Program structure:
 
 ![JavaScript view](../figures/fig_code.png)
 
-**Export before submission:** in MakeCode choose *Download* for `Face.hex`, and copy the JavaScript view to `Face.js`. Place both files in this folder. The current repository does not contain the `.hex` because it is produced by the MakeCode editor.
+The compiled program is included as `microbit-face-rec.hex`. The JavaScript view is shown above; if the project is edited, download a new `.hex` from MakeCode and replace this file.
 
 ## Hash program
 

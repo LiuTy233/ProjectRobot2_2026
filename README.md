@@ -19,7 +19,7 @@ Author: **Liu Tingyuan (20248380015)** — single-person project
 | `reports/` | Technical Report, Socio-Technical Analysis Report, Career Development Plan |
 | `presentation/` | 11-slide presentation for the 5-minute talk (slide 7 = video, slide 9 = hash) |
 | `agile/` | Task board (backlog, tasks, sprints, burndown chart) |
-| `code/` | `face_hash.py` and the MakeCode project (export to be added) |
+| `code/` | `face_hash.py`, hash demo and the compiled micro:bit program |
 | `figures/` | Architecture, program flow, burndown, hash flow, hash output, code screenshot |
 | `docs/` | English narration (`narration.txt`) |
 | `templates/` | Official Tech Report cover page |
@@ -31,7 +31,7 @@ Author: **Liu Tingyuan (20248380015)** — single-person project
 3. Register each person on the module (IDs 0, 1, 2).
 4. Download to the micro:bit V2.
 
-> **Missing file:** export the MakeCode project as `code/Face.hex` (and, if possible, `code/Face.js`) before submission. The program is documented in `code/README.md`.
+> The compiled program is included as `code/microbit-face-rec.hex`. The JavaScript view is in `figures/fig_code.png`; if the MakeCode project is edited, download a new `.hex` and replace this file. The program is documented in `code/README.md`.
 
 ## Running the hash program
 
@@ -52,7 +52,7 @@ This needs `pyserial` and a serial line from the robot; without it, use `--demo`
 
 ## Reports
 
-The reports are working drafts. Replace every `[bracketed]` item and add the missing photos and Git graphs before converting them to PDF with the official cover page.
+The reports are working drafts. Add the remaining photo and Git-graph figures and the video link before converting them to PDF with the official cover page. The test section uses qualitative verification; no formal test data was collected.
 
 - Technical report: `reports/Tech_Report_DRAFT.docx`
 - Socio-technical report: `reports/Socio-Technical_Report_DRAFT.docx`

@@ -5,7 +5,7 @@ Deadline: **20 December 2026**. Repository: **ProjectRobot2_2026**. Single-perso
 ## Reports
 
 - [ ] Replace `[ ]`, `[battery pack]`, `[confirm pins]`, email, SETU ID and date.
-- [ ] Fill the measured values in the Technical Report test table (`[ ] / 30`, `[ ] ms`, restarts).
+- [ ] The report uses qualitative verification; no formal test data is required.
 - [ ] Add the two Git graphs: Part 1 (Figure 2) and section 15 (Figure 10).
 - [ ] Add the three photographs: assembled robot (Figure 5), LED 0/1/2 (Figure 6), registration (Figure 7).
 - [ ] Complete the CDP personal audit, goals, company profile, business plan and online CV links.
@@ -16,7 +16,7 @@ Deadline: **20 December 2026**. Repository: **ProjectRobot2_2026**. Single-perso
 
 ## Code and evidence
 
-- [ ] Add `code/Face.hex` (and `Face.js` if available) exported from MakeCode.
+- [ ] Check that `code/microbit-face-rec.hex` is present.
 - [ ] Run `python face_hash.py --demo` and keep `hash_demo_output.txt` / `fig_hash_output.png`.
 - [ ] Add `photos/` with the real robot, LED and registration pictures.
 - [ ] Add the Git graph screenshot.
