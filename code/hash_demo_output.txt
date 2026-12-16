@@ -1,0 +1,19 @@
+﻿ProjectRobot2 - face ID protection (salted SHA-256)
+==============================================================
+Enrolling face IDs 0, 1, 2
+face 0  salt 1780b7831601315e...  hash 72a25a0c04ce07b232c75085bbdabd2aca13f2353ce0c669fe6e2a61395e8027
+face 1  salt d27b0019696f9fb8...  hash 1bfe6cc7d2d09b2ffc01e0819726fb9cb7c085b8421872e928ef446f90b8756f
+face 2  salt 26a5982711cabe5a...  hash eb382d9221efc74a1568f14c5630d77d5951accd9cd971ac44b7d804dd39265c
+
+Verification
+face 0  PASS
+face 1  PASS
+face 2  PASS
+
+Tamper test (change one character of the stored hash for face 2)
+changed: dd39265c -> dd392650
+verify face 2 after change: FAIL
+after restore: PASS
+
+Records saved to face_db.json
+Only the salt and the digest are stored - no face image.
